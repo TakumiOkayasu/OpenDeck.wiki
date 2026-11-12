@@ -1,8 +1,14 @@
-# 
+# 実行結果
 
-`$ mise exec -- uv run python tools/n4pro_display_diagnostic.py`
+## コマンド
 
+```powershell
+$ mise exec -- uv run python tools/n4pro_display_diagnostic.py
 ```
+
+## 取得した値
+
+```json
 {"type": "session", "time": "2026-11-12T11:39:58.737+09:00", "schema_version": 1, "platform": "Windows-11-10.0.26300-SP0", "python": "3.15.2", "revision": "37d3a7cdf7c6e01f9d0b67bea95110e12273ddbf", "sdk_revision": "fc124cb5bc8fe0cd6c72d3f2af80588adc7dcffb", "device_index": null}
 {"type": "image_sent", "time": "2026-11-12T11:40:03.767+09:00", "target": "background"}
 {"type": "image_sent", "time": "2026-11-12T11:40:28.127+09:00", "target": "display-1", "label": "D1"}
