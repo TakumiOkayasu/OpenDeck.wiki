@@ -269,8 +269,8 @@ opendeck: DEBUG: N4 Pro closed
 
 を追加。
 
-```
- OpenDeck  mise exec -- uv run opendeck run examples/buttons.json --debug
+```powershell
+$ mise exec -- uv run opendeck run examples/buttons.json --debug
 opendeck: DEBUG: Loading StreamDock SDK from C:\prog\OpenDeck\vendor\streamdock-sdk
 opendeck: DEBUG: Enumerating N4 Pro devices
 opendeck: DEBUG: Selected N4 Pro index=0 serial='494900780F32'
