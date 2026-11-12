@@ -256,3 +256,169 @@ opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
 opendeck: DEBUG: Closing N4 Pro
 opendeck: DEBUG: N4 Pro closed
 ```
+
+---
+
+## 追記
+
+テスト漏れがあったので追記する。
+
+1. 左回転
+2. 押下
+3. 押下状態で左回転
+
+を追加。
+
+```
+ OpenDeck  mise exec -- uv run opendeck run examples/buttons.json --debug
+opendeck: DEBUG: Loading StreamDock SDK from C:\prog\OpenDeck\vendor\streamdock-sdk
+opendeck: DEBUG: Enumerating N4 Pro devices
+opendeck: DEBUG: Selected N4 Pro index=0 serial='494900780F32'
+opendeck: DEBUG: Opening N4 Pro
+opendeck: DEBUG: SDK open completed; initializing N4 Pro
+opendeck: DEBUG: SDK initialization completed; firmware='V4.N4 Pro E.02.010'
+opendeck: Waiting for N4 Pro input; press Ctrl+C to exit.
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 37 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 37 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_1: 'knob_1'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 35 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 35 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_2: 'knob_2'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 90 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 33 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 33 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_3: 'knob_3'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_ROTATE: 'knob_rotate'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_ROTATE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 36 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 36 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.KNOB_PRESS: 'knob_press'>, key=None, knob_id=<KnobId.KNOB_4: 'knob_4'>, dip_id=None, direction=None, state=1, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.KNOB_PRESS
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 00 01 02 93 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 90 00 58 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 88 00 56 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 60 00 4d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 40 00 45 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 14 00 3f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 01 c8 00 37 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 01 3b 00 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 d5 00 34 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 5b 00 39 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 00 01 00 2d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 2d 00 3b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 2d 00 3b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 3c 00 38 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 5e 00 35 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 90 00 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 c9 00 2f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 01 71 00 27 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 01 bf 00 23 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 07 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 4a 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 88 00 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 c3 00 23 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 38 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK decoded input: InputEvent(event_type=<EventType.SWIPE: 'swipe'>, key=None, knob_id=None, dip_id=None, direction=<Direction.LEFT: 'left'>, state=0, x=None, y=None, raw_data=None)
+opendeck: DEBUG: Ignoring non-button input: EventType.SWIPE
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 00 01 00 ba 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 58 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 58 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 58 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 37 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 00 ba 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 b1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 00 01 02 39 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 2c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 48 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 41 52 58 00 00 00 02 39 00 5a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: SDK raw input: length=512 prefix=41 43 4b 00 00 4f 4b 00 00 b2 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+opendeck: DEBUG: Closing N4 Pro
+opendeck: DEBUG: N4 Pro closed
+```
