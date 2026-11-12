@@ -6,379 +6,542 @@
 $ mise exec -- uv run python tools/n4pro_display_diagnostic.py
 ```
 
+## 更新日
+
+2026-11-12 14:30
+
 ## 取得した値
 
-```json
-{"type": "session", "time": "2026-11-12T11:39:58.737+09:00", "schema_version": 1, "platform": "Windows-11-10.0.26300-SP0", "python": "3.15.2", "revision": "37d3a7cdf7c6e01f9d0b67bea95110e12273ddbf", "sdk_revision": "fc124cb5bc8fe0cd6c72d3f2af80588adc7dcffb", "device_index": null}
-{"type": "image_sent", "time": "2026-11-12T11:40:03.767+09:00", "target": "background"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.127+09:00", "target": "display-1", "label": "D1"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.128+09:00", "target": "display-2", "label": "D2"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.131+09:00", "target": "display-3", "label": "D3"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.132+09:00", "target": "display-4", "label": "D4"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.133+09:00", "target": "display-5", "label": "D5"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.134+09:00", "target": "display-6", "label": "D6"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.135+09:00", "target": "display-7", "label": "D7"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.136+09:00", "target": "display-8", "label": "D8"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.137+09:00", "target": "display-9", "label": "D9"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.138+09:00", "target": "display-10", "label": "D10"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.139+09:00", "target": "display-11", "label": "D11"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.141+09:00", "target": "display-12", "label": "D12"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.142+09:00", "target": "display-13", "label": "D13"}
-{"type": "image_sent", "time": "2026-11-12T11:40:28.143+09:00", "target": "display-14", "label": "D14"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-1"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-2"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-3"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-4"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:41:02.269+09:00", "step": null, "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "slot": "input-10"}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 68, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 68, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 68, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 68, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 68, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 290, "y": 88}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 504, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 700, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 121, "y": 90}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 166, "y": 86}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 238, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 324, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 421, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 549, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 731, "y": 85}
-{"type": "swipe", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "direction": "left"}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 601, "y": 100}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 540, "y": 95}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 461, "y": 90}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 370, "y": 85}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 273, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "x": 144, "y": 74}
-{"type": "swipe", "time": "2026-11-12T11:41:02.270+09:00", "step": null, "direction": "right"}
-{"type": "step_start", "time": "2026-11-12T11:41:02.270+09:00", "step": "touch_top_left"}
-{"type": "step_end", "time": "2026-11-12T11:41:07.321+09:00", "step": "touch_top_left"}
-{"type": "touch", "time": "2026-11-12T11:41:12.136+09:00", "step": null, "x": 38, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:41:12.137+09:00", "step": null, "x": 38, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:41:12.137+09:00", "step": null, "x": 38, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:41:12.137+09:00", "step": null, "x": 38, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:41:12.137+09:00", "step": null, "x": 38, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:41:12.137+09:00", "step": null, "x": 38, "y": 65}
-{"type": "step_start", "time": "2026-11-12T11:41:12.137+09:00", "step": "touch_top_right"}
-{"type": "touch", "time": "2026-11-12T11:41:13.301+09:00", "step": "touch_top_right", "x": 693, "y": 115}
-{"type": "touch", "time": "2026-11-12T11:41:13.351+09:00", "step": "touch_top_right", "x": 693, "y": 115}
-{"type": "touch", "time": "2026-11-12T11:41:14.107+09:00", "step": "touch_top_right", "x": 607, "y": 70}
-{"type": "touch", "time": "2026-11-12T11:41:14.158+09:00", "step": "touch_top_right", "x": 607, "y": 70}
-{"type": "touch", "time": "2026-11-12T11:41:14.209+09:00", "step": "touch_top_right", "x": 607, "y": 70}
-{"type": "touch", "time": "2026-11-12T11:41:14.917+09:00", "step": "touch_top_right", "x": 735, "y": 84}
-{"type": "touch", "time": "2026-11-12T11:41:14.967+09:00", "step": "touch_top_right", "x": 735, "y": 84}
-{"type": "step_end", "time": "2026-11-12T11:41:17.140+09:00", "step": "touch_top_right"}
-{"type": "step_start", "time": "2026-11-12T11:41:19.254+09:00", "step": "touch_center"}
-{"type": "touch", "time": "2026-11-12T11:41:20.716+09:00", "step": "touch_center", "x": 300, "y": 98}
-{"type": "touch", "time": "2026-11-12T11:41:20.766+09:00", "step": "touch_center", "x": 300, "y": 98}
-{"type": "touch", "time": "2026-11-12T11:41:20.817+09:00", "step": "touch_center", "x": 300, "y": 98}
-{"type": "touch", "time": "2026-11-12T11:41:20.817+09:00", "step": "touch_center", "x": 300, "y": 98}
-{"type": "touch", "time": "2026-11-12T11:41:20.867+09:00", "step": "touch_center", "x": 300, "y": 98}
-{"type": "touch", "time": "2026-11-12T11:41:21.372+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.423+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.474+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.474+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.524+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.575+09:00", "step": "touch_center", "x": 484, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:21.978+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:41:22.029+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:41:22.080+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:41:22.080+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:41:22.131+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:41:22.181+09:00", "step": "touch_center", "x": 380, "y": 67}
-{"type": "step_end", "time": "2026-11-12T11:41:24.305+09:00", "step": "touch_center"}
-{"type": "step_start", "time": "2026-11-12T11:41:36.966+09:00", "step": "touch_bottom_left"}
-{"type": "touch", "time": "2026-11-12T11:41:39.084+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.084+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.135+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.185+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.185+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.236+09:00", "step": "touch_bottom_left", "x": 69, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:39.942+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:39.992+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:40.043+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:40.043+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:40.093+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:40.144+09:00", "step": "touch_bottom_left", "x": 124, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:41:40.851+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:40.902+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:40.952+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:40.952+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:41.002+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:41.053+09:00", "step": "touch_bottom_left", "x": 137, "y": 101}
-{"type": "touch", "time": "2026-11-12T11:41:41.558+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.609+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.659+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.660+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.710+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.760+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:41.812+09:00", "step": "touch_bottom_left", "x": 189, "y": 48}
-{"type": "step_end", "time": "2026-11-12T11:41:42.014+09:00", "step": "touch_bottom_left"}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:41:54.908+09:00", "step": null, "x": 182, "y": 119}
-{"type": "step_start", "time": "2026-11-12T11:41:54.908+09:00", "step": "touch_bottom_right"}
-{"type": "touch", "time": "2026-11-12T11:41:56.825+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:56.876+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:56.927+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:56.978+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:56.978+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:57.029+09:00", "step": "touch_bottom_right", "x": 514, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:41:57.533+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.583+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.634+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.634+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.685+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.736+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:57.736+09:00", "step": "touch_bottom_right", "x": 747, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:41:58.192+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.242+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.293+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.293+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.344+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.394+09:00", "step": "touch_bottom_right", "x": 633, "y": 48}
-{"type": "touch", "time": "2026-11-12T11:41:58.799+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:58.849+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:58.849+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:58.900+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:58.951+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:58.951+09:00", "step": "touch_bottom_right", "x": 753, "y": 34}
-{"type": "touch", "time": "2026-11-12T11:41:59.404+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "touch", "time": "2026-11-12T11:41:59.454+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "touch", "time": "2026-11-12T11:41:59.454+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "touch", "time": "2026-11-12T11:41:59.505+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "touch", "time": "2026-11-12T11:41:59.555+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "touch", "time": "2026-11-12T11:41:59.555+09:00", "step": "touch_bottom_right", "x": 629, "y": 111}
-{"type": "step_end", "time": "2026-11-12T11:41:59.958+09:00", "step": "touch_bottom_right"}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 755, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 558, "y": 42}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 558, "y": 42}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 558, "y": 42}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 558, "y": 42}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 558, "y": 42}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 445, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 445, "y": 119}
-{"type": "touch", "time": "2026-11-12T11:42:07.407+09:00", "step": null, "x": 445, "y": 119}
-{"type": "step_start", "time": "2026-11-12T11:42:07.407+09:00", "step": "swipe_left"}
-{"type": "touch", "time": "2026-11-12T11:42:08.870+09:00", "step": "swipe_left", "x": 656, "y": 76}
-{"type": "touch", "time": "2026-11-12T11:42:08.920+09:00", "step": "swipe_left", "x": 649, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:08.970+09:00", "step": "swipe_left", "x": 606, "y": 71}
-{"type": "touch", "time": "2026-11-12T11:42:08.971+09:00", "step": "swipe_left", "x": 560, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:42:09.021+09:00", "step": "swipe_left", "x": 492, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:42:09.071+09:00", "step": "swipe_left", "x": 435, "y": 64}
-{"type": "touch", "time": "2026-11-12T11:42:09.072+09:00", "step": "swipe_left", "x": 324, "y": 64}
-{"type": "touch", "time": "2026-11-12T11:42:09.122+09:00", "step": "swipe_left", "x": 274, "y": 64}
-{"type": "touch", "time": "2026-11-12T11:42:09.173+09:00", "step": "swipe_left", "x": 238, "y": 64}
-{"type": "touch", "time": "2026-11-12T11:42:09.173+09:00", "step": "swipe_left", "x": 186, "y": 66}
-{"type": "swipe", "time": "2026-11-12T11:42:09.224+09:00", "step": "swipe_left", "direction": "right"}
-{"type": "touch", "time": "2026-11-12T11:42:09.830+09:00", "step": "swipe_left", "x": 695, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:09.831+09:00", "step": "swipe_left", "x": 695, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:09.881+09:00", "step": "swipe_left", "x": 692, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:09.931+09:00", "step": "swipe_left", "x": 671, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:09.931+09:00", "step": "swipe_left", "x": 627, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:09.982+09:00", "step": "swipe_left", "x": 576, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:10.032+09:00", "step": "swipe_left", "x": 460, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:10.032+09:00", "step": "swipe_left", "x": 406, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:10.083+09:00", "step": "swipe_left", "x": 340, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:10.133+09:00", "step": "swipe_left", "x": 294, "y": 114}
-{"type": "touch", "time": "2026-11-12T11:42:10.184+09:00", "step": "swipe_left", "x": 252, "y": 114}
-{"type": "swipe", "time": "2026-11-12T11:42:10.184+09:00", "step": "swipe_left", "direction": "right"}
-{"type": "touch", "time": "2026-11-12T11:42:10.792+09:00", "step": "swipe_left", "x": 685, "y": 90}
-{"type": "touch", "time": "2026-11-12T11:42:10.842+09:00", "step": "swipe_left", "x": 633, "y": 83}
-{"type": "touch", "time": "2026-11-12T11:42:10.893+09:00", "step": "swipe_left", "x": 570, "y": 77}
-{"type": "touch", "time": "2026-11-12T11:42:10.893+09:00", "step": "swipe_left", "x": 495, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:42:10.943+09:00", "step": "swipe_left", "x": 414, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:10.994+09:00", "step": "swipe_left", "x": 343, "y": 66}
-{"type": "touch", "time": "2026-11-12T11:42:10.994+09:00", "step": "swipe_left", "x": 211, "y": 66}
-{"type": "touch", "time": "2026-11-12T11:42:11.045+09:00", "step": "swipe_left", "x": 178, "y": 66}
-{"type": "touch", "time": "2026-11-12T11:42:11.096+09:00", "step": "swipe_left", "x": 142, "y": 67}
-{"type": "swipe", "time": "2026-11-12T11:42:11.096+09:00", "step": "swipe_left", "direction": "right"}
-{"type": "touch", "time": "2026-11-12T11:42:11.652+09:00", "step": "swipe_left", "x": 707, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:11.652+09:00", "step": "swipe_left", "x": 704, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:11.702+09:00", "step": "swipe_left", "x": 645, "y": 65}
-{"type": "touch", "time": "2026-11-12T11:42:11.752+09:00", "step": "swipe_left", "x": 585, "y": 62}
-{"type": "touch", "time": "2026-11-12T11:42:11.803+09:00", "step": "swipe_left", "x": 516, "y": 60}
-{"type": "touch", "time": "2026-11-12T11:42:11.803+09:00", "step": "swipe_left", "x": 441, "y": 58}
-{"type": "touch", "time": "2026-11-12T11:42:11.854+09:00", "step": "swipe_left", "x": 300, "y": 58}
-{"type": "touch", "time": "2026-11-12T11:42:11.905+09:00", "step": "swipe_left", "x": 235, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:11.905+09:00", "step": "swipe_left", "x": 198, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:11.955+09:00", "step": "swipe_left", "x": 175, "y": 56}
-{"type": "swipe", "time": "2026-11-12T11:42:11.956+09:00", "step": "swipe_left", "direction": "right"}
-{"type": "step_end", "time": "2026-11-12T11:42:12.410+09:00", "step": "swipe_left"}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 459, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 445, "y": 66}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 399, "y": 64}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 332, "y": 63}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 263, "y": 61}
-{"type": "touch", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "x": 193, "y": 60}
-{"type": "swipe", "time": "2026-11-12T11:42:15.117+09:00", "step": null, "direction": "right"}
-{"type": "step_start", "time": "2026-11-12T11:42:15.117+09:00", "step": "swipe_right"}
-{"type": "touch", "time": "2026-11-12T11:42:16.377+09:00", "step": "swipe_right", "x": 114, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:42:16.427+09:00", "step": "swipe_right", "x": 114, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:42:16.428+09:00", "step": "swipe_right", "x": 114, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:42:16.478+09:00", "step": "swipe_right", "x": 127, "y": 72}
-{"type": "touch", "time": "2026-11-12T11:42:16.528+09:00", "step": "swipe_right", "x": 172, "y": 70}
-{"type": "touch", "time": "2026-11-12T11:42:16.579+09:00", "step": "swipe_right", "x": 215, "y": 68}
-{"type": "touch", "time": "2026-11-12T11:42:16.579+09:00", "step": "swipe_right", "x": 326, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:16.629+09:00", "step": "swipe_right", "x": 374, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:16.680+09:00", "step": "swipe_right", "x": 416, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:16.680+09:00", "step": "swipe_right", "x": 445, "y": 67}
-{"type": "touch", "time": "2026-11-12T11:42:16.731+09:00", "step": "swipe_right", "x": 461, "y": 67}
-{"type": "swipe", "time": "2026-11-12T11:42:16.731+09:00", "step": "swipe_right", "direction": "left"}
-{"type": "touch", "time": "2026-11-12T11:42:17.186+09:00", "step": "swipe_right", "x": 99, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:17.237+09:00", "step": "swipe_right", "x": 99, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:17.237+09:00", "step": "swipe_right", "x": 113, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:17.287+09:00", "step": "swipe_right", "x": 172, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:17.338+09:00", "step": "swipe_right", "x": 227, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:17.389+09:00", "step": "swipe_right", "x": 287, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:17.389+09:00", "step": "swipe_right", "x": 422, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:17.440+09:00", "step": "swipe_right", "x": 484, "y": 75}
-{"type": "touch", "time": "2026-11-12T11:42:17.491+09:00", "step": "swipe_right", "x": 553, "y": 77}
-{"type": "touch", "time": "2026-11-12T11:42:17.491+09:00", "step": "swipe_right", "x": 590, "y": 78}
-{"type": "touch", "time": "2026-11-12T11:42:17.542+09:00", "step": "swipe_right", "x": 620, "y": 80}
-{"type": "touch", "time": "2026-11-12T11:42:17.592+09:00", "step": "swipe_right", "x": 640, "y": 80}
-{"type": "swipe", "time": "2026-11-12T11:42:17.592+09:00", "step": "swipe_right", "direction": "left"}
-{"type": "touch", "time": "2026-11-12T11:42:18.097+09:00", "step": "swipe_right", "x": 529, "y": 96}
-{"type": "touch", "time": "2026-11-12T11:42:18.147+09:00", "step": "swipe_right", "x": 544, "y": 97}
-{"type": "touch", "time": "2026-11-12T11:42:18.147+09:00", "step": "swipe_right", "x": 579, "y": 97}
-{"type": "touch", "time": "2026-11-12T11:42:18.197+09:00", "step": "swipe_right", "x": 625, "y": 94}
-{"type": "touch", "time": "2026-11-12T11:42:18.248+09:00", "step": "swipe_right", "x": 649, "y": 94}
-{"type": "touch", "time": "2026-11-12T11:42:18.248+09:00", "step": "swipe_right", "x": 672, "y": 94}
-{"type": "swipe", "time": "2026-11-12T11:42:18.299+09:00", "step": "swipe_right", "direction": "left"}
-{"type": "touch", "time": "2026-11-12T11:42:19.006+09:00", "step": "swipe_right", "x": 92, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:19.006+09:00", "step": "swipe_right", "x": 106, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:19.057+09:00", "step": "swipe_right", "x": 139, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:19.108+09:00", "step": "swipe_right", "x": 190, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:19.108+09:00", "step": "swipe_right", "x": 216, "y": 56}
-{"type": "touch", "time": "2026-11-12T11:42:19.158+09:00", "step": "swipe_right", "x": 229, "y": 56}
-{"type": "swipe", "time": "2026-11-12T11:42:19.209+09:00", "step": "swipe_right", "direction": "left"}
-{"type": "touch", "time": "2026-11-12T11:42:19.866+09:00", "step": "swipe_right", "x": 311, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:19.916+09:00", "step": "swipe_right", "x": 328, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:19.917+09:00", "step": "swipe_right", "x": 371, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:19.967+09:00", "step": "swipe_right", "x": 412, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:20.018+09:00", "step": "swipe_right", "x": 451, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:20.019+09:00", "step": "swipe_right", "x": 466, "y": 73}
-{"type": "touch", "time": "2026-11-12T11:42:20.069+09:00", "step": "swipe_right", "x": 478, "y": 73}
-{"type": "step_end", "time": "2026-11-12T11:42:20.119+09:00", "step": "swipe_right"}
-{"type": "swipe", "time": "2026-11-12T11:42:27.015+09:00", "step": null, "direction": "left"}
-{"type": "step_start", "time": "2026-11-12T11:42:27.015+09:00", "step": "button_1"}
-{"type": "button", "time": "2026-11-12T11:42:29.185+09:00", "step": "button_1", "slot": "input-1"}
-{"type": "step_end", "time": "2026-11-12T11:42:32.055+09:00", "step": "button_1"}
-{"type": "step_start", "time": "2026-11-12T11:42:37.075+09:00", "step": "button_2"}
-{"type": "button", "time": "2026-11-12T11:42:38.941+09:00", "step": "button_2", "slot": "input-2"}
-{"type": "step_end", "time": "2026-11-12T11:42:42.123+09:00", "step": "button_2"}
-{"type": "step_start", "time": "2026-11-12T11:42:43.677+09:00", "step": "button_3"}
-{"type": "button", "time": "2026-11-12T11:42:44.535+09:00", "step": "button_3", "slot": "input-3"}
-{"type": "step_end", "time": "2026-11-12T11:42:48.725+09:00", "step": "button_3"}
-{"type": "step_start", "time": "2026-11-12T11:42:50.190+09:00", "step": "button_4"}
-{"type": "button", "time": "2026-11-12T11:42:51.805+09:00", "step": "button_4", "slot": "input-4"}
-{"type": "step_end", "time": "2026-11-12T11:42:55.240+09:00", "step": "button_4"}
-{"type": "step_start", "time": "2026-11-12T11:42:56.511+09:00", "step": "button_5"}
-{"type": "button", "time": "2026-11-12T11:42:57.875+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:42:59.237+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:42:59.642+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:43:00.045+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:43:00.448+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "button", "time": "2026-11-12T11:43:00.850+09:00", "step": "button_5", "slot": "input-5"}
-{"type": "step_end", "time": "2026-11-12T11:43:01.554+09:00", "step": "button_5"}
-{"type": "step_start", "time": "2026-11-12T11:43:24.185+09:00", "step": "button_6"}
-{"type": "button", "time": "2026-11-12T11:43:25.245+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:25.851+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:26.103+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:26.556+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:26.960+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:27.618+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:27.769+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:28.021+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "button", "time": "2026-11-12T11:43:28.525+09:00", "step": "button_6", "slot": "input-6"}
-{"type": "step_end", "time": "2026-11-12T11:43:29.233+09:00", "step": "button_6"}
-{"type": "step_start", "time": "2026-11-12T11:43:30.649+09:00", "step": "button_7"}
-{"type": "button", "time": "2026-11-12T11:43:31.553+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:31.956+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:32.359+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:32.511+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:32.763+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:33.116+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:33.318+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:33.469+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:33.671+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:34.075+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "button", "time": "2026-11-12T11:43:34.277+09:00", "step": "button_7", "slot": "input-7"}
-{"type": "step_end", "time": "2026-11-12T11:43:35.691+09:00", "step": "button_7"}
-{"type": "step_start", "time": "2026-11-12T11:43:36.568+09:00", "step": "button_8"}
-{"type": "button", "time": "2026-11-12T11:43:37.579+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:38.084+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:38.287+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:38.690+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:38.994+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:39.145+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:39.296+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:39.549+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:39.902+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:40.105+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:40.760+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:41.115+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "button", "time": "2026-11-12T11:43:41.317+09:00", "step": "button_8", "slot": "input-8"}
-{"type": "step_end", "time": "2026-11-12T11:43:41.570+09:00", "step": "button_8"}
-{"type": "button", "time": "2026-11-12T11:43:43.320+09:00", "step": null, "slot": "input-8"}
-{"type": "step_start", "time": "2026-11-12T11:43:43.321+09:00", "step": "button_9"}
-{"type": "button", "time": "2026-11-12T11:43:44.229+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:44.885+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:45.341+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:45.544+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:45.948+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:46.150+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:46.555+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:46.960+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "button", "time": "2026-11-12T11:43:47.163+09:00", "step": "button_9", "slot": "input-9"}
-{"type": "step_end", "time": "2026-11-12T11:43:48.323+09:00", "step": "button_9"}
-{"type": "step_start", "time": "2026-11-12T11:43:49.253+09:00", "step": "button_10"}
-{"type": "button", "time": "2026-11-12T11:43:49.860+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:50.419+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:50.621+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:51.025+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:51.530+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:51.782+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:52.186+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "button", "time": "2026-11-12T11:43:52.540+09:00", "step": "button_10", "slot": "input-10"}
-{"type": "step_end", "time": "2026-11-12T11:43:54.256+09:00", "step": "button_10"}
-{"type": "finished", "time": "2026-11-12T11:43:59.971+09:00"}
+```jsonl
+{"type": "session", "time": "2026-11-12T14:25:07.871+09:00", "schema_version": 1, "platform": "Windows-11-10.0.26300-SP0", "python": "3.15.2", "revision": "9a31e6c024cb0347550585a0fd495464bce20d5e", "sdk_revision": "fc124cb5bc8fe0cd6c72d3f2af80588adc7dcffb", "device_index": null}
+{"type": "image_sent", "time": "2026-11-12T14:25:11.875+09:00", "target": "background"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.002+09:00", "target": "display-1", "label": "D1"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.003+09:00", "target": "display-2", "label": "D2"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.008+09:00", "target": "display-3", "label": "D3"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.009+09:00", "target": "display-4", "label": "D4"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.010+09:00", "target": "display-5", "label": "D5"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.011+09:00", "target": "display-6", "label": "D6"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.012+09:00", "target": "display-7", "label": "D7"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.013+09:00", "target": "display-8", "label": "D8"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.014+09:00", "target": "display-9", "label": "D9"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.015+09:00", "target": "display-10", "label": "D10"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.016+09:00", "target": "display-11", "label": "D11"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.017+09:00", "target": "display-12", "label": "D12"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.019+09:00", "target": "display-13", "label": "D13"}
+{"type": "image_sent", "time": "2026-11-12T14:25:15.020+09:00", "target": "display-14", "label": "D14"}
+{"type": "step_start", "time": "2026-11-12T14:25:22.285+09:00", "step": "touch_top_left"}
+{"type": "touch", "time": "2026-11-12T14:25:23.345+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.345+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.396+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.447+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.447+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.497+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.548+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.548+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.598+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.648+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.649+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.699+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.750+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.800+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.800+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.851+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.901+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.901+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:23.951+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.002+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.002+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.053+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.103+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.104+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.154+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.204+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.255+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.255+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.306+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.357+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.357+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.408+09:00", "step": "touch_top_left", "x": 8, "y": 50}
+{"type": "touch", "time": "2026-11-12T14:25:24.712+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.763+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.813+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.813+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.864+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.917+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.917+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:24.967+09:00", "step": "touch_top_left", "x": 13, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:25:25.624+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.675+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.726+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.726+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.777+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.827+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.827+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:25:25.878+09:00", "step": "touch_top_left", "x": 8, "y": 46}
+{"type": "step_end", "time": "2026-11-12T14:25:27.295+09:00", "step": "touch_top_left"}
+{"type": "step_start", "time": "2026-11-12T14:25:32.316+09:00", "step": "touch_top_right"}
+{"type": "touch", "time": "2026-11-12T14:25:33.623+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.674+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.724+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.724+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.775+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.825+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.875+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.876+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.926+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "touch", "time": "2026-11-12T14:25:33.976+09:00", "step": "touch_top_right", "x": 781, "y": 4}
+{"type": "step_end", "time": "2026-11-12T14:25:37.360+09:00", "step": "touch_top_right"}
+{"type": "step_start", "time": "2026-11-12T14:25:39.761+09:00", "step": "touch_center"}
+{"type": "touch", "time": "2026-11-12T14:25:40.975+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.025+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.076+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.076+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.126+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.177+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.228+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.228+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.278+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.329+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.329+09:00", "step": "touch_center", "x": 380, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:25:41.580+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.580+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.631+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.682+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.682+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.732+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.783+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:41.783+09:00", "step": "touch_center", "x": 387, "y": 56}
+{"type": "touch", "time": "2026-11-12T14:25:42.188+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.238+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.238+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.289+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.339+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.390+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.390+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.440+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.491+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.492+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.542+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.593+09:00", "step": "touch_center", "x": 369, "y": 1}
+{"type": "touch", "time": "2026-11-12T14:25:42.744+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.744+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.795+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.845+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.895+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.895+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.946+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.996+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:42.996+09:00", "step": "touch_center", "x": 380, "y": 8}
+{"type": "touch", "time": "2026-11-12T14:25:43.199+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.250+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.300+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.300+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.351+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.401+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.401+09:00", "step": "touch_center", "x": 385, "y": 27}
+{"type": "touch", "time": "2026-11-12T14:25:43.653+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.704+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.754+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.754+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.804+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.855+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.855+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.905+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:43.956+09:00", "step": "touch_center", "x": 379, "y": 37}
+{"type": "touch", "time": "2026-11-12T14:25:44.158+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.158+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.209+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.260+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.260+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.310+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.361+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.412+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.412+09:00", "step": "touch_center", "x": 384, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:25:44.614+09:00", "step": "touch_center", "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:44.665+09:00", "step": "touch_center", "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:44.715+09:00", "step": "touch_center", "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:44.716+09:00", "step": "touch_center", "x": 384, "y": 66}
+{"type": "step_end", "time": "2026-11-12T14:25:44.766+09:00", "step": "touch_center"}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:25:46.616+09:00", "step": null, "x": 384, "y": 66}
+{"type": "step_start", "time": "2026-11-12T14:25:46.616+09:00", "step": "touch_bottom_left"}
+{"type": "touch", "time": "2026-11-12T14:25:47.526+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:47.526+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:47.577+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:47.627+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:47.627+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:47.678+09:00", "step": "touch_bottom_left", "x": 5, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.031+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.082+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.132+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.132+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.183+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:48.233+09:00", "step": "touch_bottom_left", "x": 6, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.142+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.193+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.244+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.244+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.294+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.345+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.447+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.447+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.548+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.599+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.649+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:49.700+09:00", "step": "touch_bottom_left", "x": 1, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.053+09:00", "step": "touch_bottom_left", "x": 3, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.103+09:00", "step": "touch_bottom_left", "x": 3, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.104+09:00", "step": "touch_bottom_left", "x": 3, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.154+09:00", "step": "touch_bottom_left", "x": 3, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.204+09:00", "step": "touch_bottom_left", "x": 3, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.457+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.508+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.559+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.559+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.609+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.661+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "touch", "time": "2026-11-12T14:25:50.661+09:00", "step": "touch_bottom_left", "x": 7, "y": 119}
+{"type": "step_end", "time": "2026-11-12T14:25:51.621+09:00", "step": "touch_bottom_left"}
+{"type": "step_start", "time": "2026-11-12T14:25:54.911+09:00", "step": "touch_bottom_right"}
+{"type": "touch", "time": "2026-11-12T14:25:55.719+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.770+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.770+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.820+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.871+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.922+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.922+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:55.972+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:56.023+09:00", "step": "touch_bottom_right", "x": 790, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:56.124+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.175+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.226+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.226+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.276+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.327+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.377+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.377+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.428+09:00", "step": "touch_bottom_right", "x": 792, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:25:56.681+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.732+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.732+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.783+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.833+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.833+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:56.884+09:00", "step": "touch_bottom_right", "x": 791, "y": 82}
+{"type": "touch", "time": "2026-11-12T14:25:57.390+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.390+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.441+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.492+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.492+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.542+09:00", "step": "touch_bottom_right", "x": 793, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:57.846+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:57.897+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:57.947+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:57.947+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:57.998+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:58.048+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:58.049+09:00", "step": "touch_bottom_right", "x": 790, "y": 75}
+{"type": "touch", "time": "2026-11-12T14:25:58.403+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.453+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.454+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.504+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.555+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.555+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.606+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.657+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.657+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.708+09:00", "step": "touch_bottom_right", "x": 795, "y": 80}
+{"type": "touch", "time": "2026-11-12T14:25:58.860+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:58.860+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:58.911+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:58.961+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:58.961+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.012+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.062+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.112+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.112+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.163+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.213+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.213+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.264+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.314+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.314+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.364+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.415+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.415+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.465+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.515+09:00", "step": "touch_bottom_right", "x": 791, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:25:59.717+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:59.767+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:59.767+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:59.817+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:59.868+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:25:59.868+09:00", "step": "touch_bottom_right", "x": 785, "y": 78}
+{"type": "step_end", "time": "2026-11-12T14:25:59.918+09:00", "step": "touch_bottom_right"}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 785, "y": 78}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "touch", "time": "2026-11-12T14:26:03.000+09:00", "step": null, "x": 781, "y": 77}
+{"type": "step_start", "time": "2026-11-12T14:26:03.000+09:00", "step": "swipe_left"}
+{"type": "touch", "time": "2026-11-12T14:26:04.262+09:00", "step": "swipe_left", "x": 671, "y": 54}
+{"type": "touch", "time": "2026-11-12T14:26:04.262+09:00", "step": "swipe_left", "x": 671, "y": 54}
+{"type": "touch", "time": "2026-11-12T14:26:04.312+09:00", "step": "swipe_left", "x": 671, "y": 54}
+{"type": "touch", "time": "2026-11-12T14:26:04.363+09:00", "step": "swipe_left", "x": 671, "y": 54}
+{"type": "touch", "time": "2026-11-12T14:26:04.363+09:00", "step": "swipe_left", "x": 671, "y": 54}
+{"type": "touch", "time": "2026-11-12T14:26:04.414+09:00", "step": "swipe_left", "x": 662, "y": 57}
+{"type": "touch", "time": "2026-11-12T14:26:04.467+09:00", "step": "swipe_left", "x": 629, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:26:04.467+09:00", "step": "swipe_left", "x": 616, "y": 70}
+{"type": "touch", "time": "2026-11-12T14:26:04.517+09:00", "step": "swipe_left", "x": 585, "y": 79}
+{"type": "touch", "time": "2026-11-12T14:26:04.568+09:00", "step": "swipe_left", "x": 567, "y": 84}
+{"type": "touch", "time": "2026-11-12T14:26:04.619+09:00", "step": "swipe_left", "x": 549, "y": 89}
+{"type": "touch", "time": "2026-11-12T14:26:04.619+09:00", "step": "swipe_left", "x": 523, "y": 94}
+{"type": "touch", "time": "2026-11-12T14:26:04.670+09:00", "step": "swipe_left", "x": 470, "y": 101}
+{"type": "touch", "time": "2026-11-12T14:26:04.720+09:00", "step": "swipe_left", "x": 434, "y": 105}
+{"type": "touch", "time": "2026-11-12T14:26:04.720+09:00", "step": "swipe_left", "x": 406, "y": 106}
+{"type": "touch", "time": "2026-11-12T14:26:04.771+09:00", "step": "swipe_left", "x": 381, "y": 108}
+{"type": "touch", "time": "2026-11-12T14:26:04.822+09:00", "step": "swipe_left", "x": 357, "y": 108}
+{"type": "touch", "time": "2026-11-12T14:26:04.822+09:00", "step": "swipe_left", "x": 330, "y": 108}
+{"type": "touch", "time": "2026-11-12T14:26:04.872+09:00", "step": "swipe_left", "x": 265, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:04.923+09:00", "step": "swipe_left", "x": 235, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:04.923+09:00", "step": "swipe_left", "x": 212, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:04.973+09:00", "step": "swipe_left", "x": 181, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:05.024+09:00", "step": "swipe_left", "x": 155, "y": 108}
+{"type": "touch", "time": "2026-11-12T14:26:05.024+09:00", "step": "swipe_left", "x": 119, "y": 104}
+{"type": "touch", "time": "2026-11-12T14:26:05.579+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.630+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.681+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.681+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.731+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.782+09:00", "step": "swipe_left", "x": 681, "y": 59}
+{"type": "touch", "time": "2026-11-12T14:26:05.782+09:00", "step": "swipe_left", "x": 675, "y": 60}
+{"type": "touch", "time": "2026-11-12T14:26:05.833+09:00", "step": "swipe_left", "x": 652, "y": 64}
+{"type": "touch", "time": "2026-11-12T14:26:05.883+09:00", "step": "swipe_left", "x": 633, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:05.934+09:00", "step": "swipe_left", "x": 617, "y": 69}
+{"type": "touch", "time": "2026-11-12T14:26:05.934+09:00", "step": "swipe_left", "x": 584, "y": 69}
+{"type": "touch", "time": "2026-11-12T14:26:05.985+09:00", "step": "swipe_left", "x": 554, "y": 69}
+{"type": "touch", "time": "2026-11-12T14:26:06.035+09:00", "step": "swipe_left", "x": 475, "y": 65}
+{"type": "touch", "time": "2026-11-12T14:26:06.035+09:00", "step": "swipe_left", "x": 428, "y": 62}
+{"type": "touch", "time": "2026-11-12T14:26:06.086+09:00", "step": "swipe_left", "x": 376, "y": 58}
+{"type": "touch", "time": "2026-11-12T14:26:06.137+09:00", "step": "swipe_left", "x": 312, "y": 53}
+{"type": "touch", "time": "2026-11-12T14:26:06.137+09:00", "step": "swipe_left", "x": 264, "y": 49}
+{"type": "touch", "time": "2026-11-12T14:26:06.188+09:00", "step": "swipe_left", "x": 223, "y": 46}
+{"type": "touch", "time": "2026-11-12T14:26:06.238+09:00", "step": "swipe_left", "x": 150, "y": 42}
+{"type": "touch", "time": "2026-11-12T14:26:06.238+09:00", "step": "swipe_left", "x": 121, "y": 41}
+{"type": "touch", "time": "2026-11-12T14:26:06.289+09:00", "step": "swipe_left", "x": 102, "y": 40}
+{"type": "touch", "time": "2026-11-12T14:26:06.339+09:00", "step": "swipe_left", "x": 94, "y": 40}
+{"type": "touch", "time": "2026-11-12T14:26:06.339+09:00", "step": "swipe_left", "x": 91, "y": 40}
+{"type": "touch", "time": "2026-11-12T14:26:06.390+09:00", "step": "swipe_left", "x": 90, "y": 40}
+{"type": "touch", "time": "2026-11-12T14:26:06.441+09:00", "step": "swipe_left", "x": 82, "y": 40}
+{"type": "swipe", "time": "2026-11-12T14:26:06.441+09:00", "step": "swipe_left", "direction": "right"}
+{"type": "touch", "time": "2026-11-12T14:26:06.945+09:00", "step": "swipe_left", "x": 586, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:06.996+09:00", "step": "swipe_left", "x": 586, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:06.996+09:00", "step": "swipe_left", "x": 586, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:07.046+09:00", "step": "swipe_left", "x": 582, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:07.097+09:00", "step": "swipe_left", "x": 570, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:07.097+09:00", "step": "swipe_left", "x": 539, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:07.148+09:00", "step": "swipe_left", "x": 483, "y": 102}
+{"type": "touch", "time": "2026-11-12T14:26:07.199+09:00", "step": "swipe_left", "x": 441, "y": 104}
+{"type": "touch", "time": "2026-11-12T14:26:07.199+09:00", "step": "swipe_left", "x": 404, "y": 105}
+{"type": "touch", "time": "2026-11-12T14:26:07.249+09:00", "step": "swipe_left", "x": 367, "y": 105}
+{"type": "touch", "time": "2026-11-12T14:26:07.300+09:00", "step": "swipe_left", "x": 332, "y": 106}
+{"type": "touch", "time": "2026-11-12T14:26:07.350+09:00", "step": "swipe_left", "x": 295, "y": 108}
+{"type": "touch", "time": "2026-11-12T14:26:07.351+09:00", "step": "swipe_left", "x": 217, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:07.401+09:00", "step": "swipe_left", "x": 191, "y": 111}
+{"type": "touch", "time": "2026-11-12T14:26:07.452+09:00", "step": "swipe_left", "x": 161, "y": 112}
+{"type": "touch", "time": "2026-11-12T14:26:07.452+09:00", "step": "swipe_left", "x": 139, "y": 113}
+{"type": "touch", "time": "2026-11-12T14:26:07.502+09:00", "step": "swipe_left", "x": 122, "y": 113}
+{"type": "touch", "time": "2026-11-12T14:26:07.552+09:00", "step": "swipe_left", "x": 106, "y": 113}
+{"type": "touch", "time": "2026-11-12T14:26:07.553+09:00", "step": "swipe_left", "x": 61, "y": 113}
+{"type": "swipe", "time": "2026-11-12T14:26:07.603+09:00", "step": "swipe_left", "direction": "right"}
+{"type": "step_end", "time": "2026-11-12T14:26:08.006+09:00", "step": "swipe_left"}
+{"type": "touch", "time": "2026-11-12T14:26:08.007+09:00", "step": null, "x": 525, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.007+09:00", "step": null, "x": 522, "y": 30}
+{"type": "step_start", "time": "2026-11-12T14:26:08.007+09:00", "step": "swipe_right"}
+{"type": "touch", "time": "2026-11-12T14:26:08.058+09:00", "step": "swipe_right", "x": 487, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.108+09:00", "step": "swipe_right", "x": 448, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.159+09:00", "step": "swipe_right", "x": 388, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.159+09:00", "step": "swipe_right", "x": 337, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.210+09:00", "step": "swipe_right", "x": 246, "y": 30}
+{"type": "touch", "time": "2026-11-12T14:26:08.260+09:00", "step": "swipe_right", "x": 202, "y": 31}
+{"type": "touch", "time": "2026-11-12T14:26:08.261+09:00", "step": "swipe_right", "x": 175, "y": 33}
+{"type": "touch", "time": "2026-11-12T14:26:08.311+09:00", "step": "swipe_right", "x": 158, "y": 36}
+{"type": "touch", "time": "2026-11-12T14:26:08.361+09:00", "step": "swipe_right", "x": 149, "y": 38}
+{"type": "swipe", "time": "2026-11-12T14:26:08.361+09:00", "step": "swipe_right", "direction": "right"}
+{"type": "touch", "time": "2026-11-12T14:26:08.664+09:00", "step": "swipe_right", "x": 289, "y": 68}
+{"type": "touch", "time": "2026-11-12T14:26:08.664+09:00", "step": "swipe_right", "x": 266, "y": 68}
+{"type": "touch", "time": "2026-11-12T14:26:08.714+09:00", "step": "swipe_right", "x": 225, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:08.764+09:00", "step": "swipe_right", "x": 184, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:08.815+09:00", "step": "swipe_right", "x": 155, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:08.815+09:00", "step": "swipe_right", "x": 125, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:08.865+09:00", "step": "swipe_right", "x": 99, "y": 67}
+{"type": "swipe", "time": "2026-11-12T14:26:08.866+09:00", "step": "swipe_right", "direction": "right"}
+{"type": "touch", "time": "2026-11-12T14:26:09.220+09:00", "step": "swipe_right", "x": 696, "y": 87}
+{"type": "touch", "time": "2026-11-12T14:26:09.270+09:00", "step": "swipe_right", "x": 696, "y": 87}
+{"type": "touch", "time": "2026-11-12T14:26:09.270+09:00", "step": "swipe_right", "x": 673, "y": 81}
+{"type": "touch", "time": "2026-11-12T14:26:09.321+09:00", "step": "swipe_right", "x": 626, "y": 74}
+{"type": "touch", "time": "2026-11-12T14:26:09.371+09:00", "step": "swipe_right", "x": 572, "y": 69}
+{"type": "touch", "time": "2026-11-12T14:26:09.422+09:00", "step": "swipe_right", "x": 495, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:26:09.422+09:00", "step": "swipe_right", "x": 386, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:26:09.473+09:00", "step": "swipe_right", "x": 346, "y": 66}
+{"type": "touch", "time": "2026-11-12T14:26:09.524+09:00", "step": "swipe_right", "x": 313, "y": 67}
+{"type": "touch", "time": "2026-11-12T14:26:09.524+09:00", "step": "swipe_right", "x": 291, "y": 68}
+{"type": "swipe", "time": "2026-11-12T14:26:09.574+09:00", "step": "swipe_right", "direction": "right"}
+{"type": "step_end", "time": "2026-11-12T14:26:13.057+09:00", "step": "swipe_right"}
+{"type": "touch", "time": "2026-11-12T14:26:20.718+09:00", "step": null, "x": 155, "y": 116}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 161, "y": 116}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 187, "y": 116}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 233, "y": 115}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 300, "y": 114}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 350, "y": 114}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 444, "y": 106}
+{"type": "swipe", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "direction": "left"}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 243, "y": 65}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 281, "y": 61}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 334, "y": 57}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 387, "y": 51}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 433, "y": 45}
+{"type": "touch", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "x": 470, "y": 37}
+{"type": "swipe", "time": "2026-11-12T14:26:20.719+09:00", "step": null, "direction": "left"}
+{"type": "step_start", "time": "2026-11-12T14:26:20.719+09:00", "step": "button_1"}
+{"type": "button", "time": "2026-11-12T14:26:22.334+09:00", "step": "button_1", "slot": "input-1"}
+{"type": "button", "time": "2026-11-12T14:26:23.341+09:00", "step": "button_1", "slot": "input-1"}
+{"type": "button", "time": "2026-11-12T14:26:24.247+09:00", "step": "button_1", "slot": "input-1"}
+{"type": "button", "time": "2026-11-12T14:26:25.054+09:00", "step": "button_1", "slot": "input-1"}
+{"type": "step_end", "time": "2026-11-12T14:26:25.762+09:00", "step": "button_1"}
+{"type": "button", "time": "2026-11-12T14:26:27.701+09:00", "step": null, "slot": "input-1"}
+{"type": "step_start", "time": "2026-11-12T14:26:27.701+09:00", "step": "button_2"}
+{"type": "button", "time": "2026-11-12T14:26:28.660+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:29.266+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:29.770+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:30.273+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:30.525+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:31.078+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "button", "time": "2026-11-12T14:26:31.835+09:00", "step": "button_2", "slot": "input-2"}
+{"type": "step_end", "time": "2026-11-12T14:26:32.743+09:00", "step": "button_2"}
+{"type": "step_start", "time": "2026-11-12T14:26:34.170+09:00", "step": "button_3"}
+{"type": "button", "time": "2026-11-12T14:26:35.028+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:35.582+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:36.036+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:36.441+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:36.694+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:36.946+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:37.098+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:37.603+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:38.006+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:38.310+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "button", "time": "2026-11-12T14:26:38.716+09:00", "step": "button_3", "slot": "input-3"}
+{"type": "step_end", "time": "2026-11-12T14:26:39.171+09:00", "step": "button_3"}
+{"type": "button", "time": "2026-11-12T14:26:40.639+09:00", "step": null, "slot": "input-3"}
+{"type": "step_start", "time": "2026-11-12T14:26:40.640+09:00", "step": "button_4"}
+{"type": "button", "time": "2026-11-12T14:26:41.295+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:41.547+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:42.051+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:42.457+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:42.709+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:43.213+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:43.618+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:44.174+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "button", "time": "2026-11-12T14:26:44.981+09:00", "step": "button_4", "slot": "input-4"}
+{"type": "step_end", "time": "2026-11-12T14:26:45.688+09:00", "step": "button_4"}
+{"type": "step_start", "time": "2026-11-12T14:26:46.932+09:00", "step": "button_5"}
+{"type": "button", "time": "2026-11-12T14:26:47.688+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:48.093+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:48.345+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:48.547+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:48.748+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:49.000+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:49.353+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:49.554+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:49.807+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:50.010+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:50.413+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:50.767+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:51.020+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:51.423+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "button", "time": "2026-11-12T14:26:51.625+09:00", "step": "button_5", "slot": "input-5"}
+{"type": "step_end", "time": "2026-11-12T14:26:51.980+09:00", "step": "button_5"}
+{"type": "step_start", "time": "2026-11-12T14:26:55.584+09:00", "step": "button_6"}
+{"type": "button", "time": "2026-11-12T14:26:56.292+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:56.545+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:56.797+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:57.049+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:57.201+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:57.504+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:57.706+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:57.859+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:58.060+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:58.464+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:58.817+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:58.968+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:59.170+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:59.371+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:26:59.673+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:27:00.076+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:27:00.429+09:00", "step": "button_6", "slot": "input-6"}
+{"type": "step_end", "time": "2026-11-12T14:27:00.630+09:00", "step": "button_6"}
+{"type": "button", "time": "2026-11-12T14:27:05.810+09:00", "step": null, "slot": "input-6"}
+{"type": "button", "time": "2026-11-12T14:27:05.810+09:00", "step": null, "slot": "input-6"}
+{"type": "step_start", "time": "2026-11-12T14:27:05.810+09:00", "step": "button_7"}
+{"type": "button", "time": "2026-11-12T14:27:06.215+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:06.720+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:07.125+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:07.377+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:07.680+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:08.134+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:08.386+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:08.639+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:09.045+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:09.449+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:09.804+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:10.258+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "button", "time": "2026-11-12T14:27:10.764+09:00", "step": "button_7", "slot": "input-7"}
+{"type": "step_end", "time": "2026-11-12T14:27:10.814+09:00", "step": "button_7"}
+{"type": "button", "time": "2026-11-12T14:27:14.011+09:00", "step": null, "slot": "input-7"}
+{"type": "step_start", "time": "2026-11-12T14:27:14.011+09:00", "step": "button_8"}
+{"type": "button", "time": "2026-11-12T14:27:14.518+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "button", "time": "2026-11-12T14:27:14.972+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "button", "time": "2026-11-12T14:27:15.324+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "button", "time": "2026-11-12T14:27:15.525+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "button", "time": "2026-11-12T14:27:16.030+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "button", "time": "2026-11-12T14:27:18.201+09:00", "step": "button_8", "slot": "input-8"}
+{"type": "step_end", "time": "2026-11-12T14:27:19.060+09:00", "step": "button_8"}
+{"type": "button", "time": "2026-11-12T14:27:20.142+09:00", "step": null, "slot": "input-8"}
+{"type": "step_start", "time": "2026-11-12T14:27:20.142+09:00", "step": "button_9"}
+{"type": "button", "time": "2026-11-12T14:27:22.164+09:00", "step": "button_9", "slot": "input-9"}
+{"type": "button", "time": "2026-11-12T14:27:24.029+09:00", "step": "button_9", "slot": "input-9"}
+{"type": "button", "time": "2026-11-12T14:27:24.433+09:00", "step": "button_9", "slot": "input-9"}
+{"type": "button", "time": "2026-11-12T14:27:24.837+09:00", "step": "button_9", "slot": "input-9"}
+{"type": "step_end", "time": "2026-11-12T14:27:25.190+09:00", "step": "button_9"}
+{"type": "step_start", "time": "2026-11-12T14:27:26.308+09:00", "step": "button_10"}
+{"type": "button", "time": "2026-11-12T14:27:28.127+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:28.380+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:28.582+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:28.735+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:30.446+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:30.748+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "button", "time": "2026-11-12T14:27:31.302+09:00", "step": "button_10", "slot": "input-10"}
+{"type": "step_end", "time": "2026-11-12T14:27:31.352+09:00", "step": "button_10"}
+{"type": "finished", "time": "2026-11-12T14:27:39.090+09:00"}
 ```
